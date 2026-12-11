@@ -1,5 +1,6 @@
-# ChibiCompanion-macApp
-🐾 A cute interactive desktop companion app for macOS, built with Swift, SwiftUI &amp; AppKit.
+# Chibi Companion
+
+A cute interactive desktop companion for macOS, built with Swift, SwiftUI, and AppKit.
 
 Chibi Companion is a small macOS app designed to bring an animated companion directly onto your desktop.
 
@@ -16,7 +17,14 @@ Chibi Companion is a small macOS app designed to bring an animated companion dir
 
 📸 Preview
 
-![Image alt](https://github.com/PurohitBhagyesh/ChibiCompanion-macApp/blob/6ed04c869f346d6ef134402ca6dc43f9ed622e13/screenshot.png)
+![Chibi Companion screenshot](screenshot.png)
+
+## Contents
+
+- [📦 Download](#-download)
+- [Requirements](#requirements)
+- [Built with](#built-with)
+- [Developer](#developer)
 
 ## 📦 Download
 
@@ -26,16 +34,18 @@ Chibi Companion is a small macOS app designed to bring an animated companion dir
 
 **macOS only.**
 
-💻 Requirements
+## Requirements
 
-* macOS
-* Apple Silicon / compatible Mac
+- macOS
+- A compatible Mac
 
-🛠️ Built With
+## Built with
 
 Swift · SwiftUI · AppKit · Xcode
 
-👨‍💻 Developer
+The repository includes the Swift view-model source and tests; the downloadable DMG is the packaged app release.
+
+## Developer
 
 Bhagyesh Purohit
 
